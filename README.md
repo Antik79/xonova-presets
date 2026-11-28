@@ -11,7 +11,7 @@ by the people who play it. One folder per creator.
 ## Playing them
 
 There is nothing to download by hand. This repository is built into XONOVA as the **XONOVA Community** library
-(XONOVA 0.3.0-beta.2 or newer):
+(XONOVA 0.4.0-beta or newer):
 
 1. Open the preset browser and pick **XONOVA Community** (or one of its collections) in the **Source** list.
 2. New presets arrive by themselves: XONOVA checks for changes once a day, and whenever you open
